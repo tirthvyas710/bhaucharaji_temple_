@@ -1,0 +1,628 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#211b18">
+  <meta name="description"
+    content="Discover Shri Bahuchar Mataji Temple in RAJKOT, Gujarat. Explore its heritage, aerial darshan, visitor information, festivals and photo gallery.">
+  <title>Shri Bahucharji Temple </title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="preload" as="image" href="assets/images/hero.webp" fetchpriority="high">
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+
+  <script>
+    // Enable preloader veil immediately before first paint when JS is available.
+    document.documentElement.classList.add("js-loading");
+  </script>
+
+  <!-- Animation libraries. The page remains usable if these CDNs are unavailable. -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" defer></script>
+  <script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+
+<body class="is-locked">
+  <!-- Refined pointer follower (desktop fine pointers only) -->
+  <div class="custom-cursor" id="custom-cursor" aria-hidden="true"></div>
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+  <!-- Full-asset preloader: opens only after fonts, images, and page resources finish loading. -->
+  <div class="temple-preloader" id="temple-preloader" role="status" aria-live="polite"
+    aria-label="Loading Shri Bahuchar Mataji Temple experience">
+    <div class="preloader-curtain preloader-curtain-top"></div>
+    <div class="preloader-curtain preloader-curtain-bottom"></div>
+    <div class="preloader-backdrop"></div>
+
+    <div class="preloader-frame" aria-hidden="true">
+      <span class="preloader-corner preloader-corner-tl"></span>
+      <span class="preloader-corner preloader-corner-tr"></span>
+      <span class="preloader-corner preloader-corner-bl"></span>
+      <span class="preloader-corner preloader-corner-br"></span>
+    </div>
+
+    <div class="preloader-center">
+
+
+      <div class="preloader-emblem">
+        <!-- <svg class="preloader-ring-svg" viewBox="0 0 160 160" aria-hidden="true">
+          <circle class="preloader-ring-track" cx="80" cy="80" r="72"></circle>
+          <circle class="preloader-ring-progress" id="preloader-ring-progress" cx="80" cy="80" r="72"></circle>
+        </svg> -->
+        <!-- <span class="preloader-emblem-orbit"></span> -->
+        <svg class="preloader-seal" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <path
+            d="M8 51h48M14 51V34l8-8 10-15 10 15 8 8v17M22 51V34l10-10 10 10v17M27 51V39h10v12M29 18h6M32 10V5M7 34l7-7 7 7M43 34l7-7 7 7" />
+          <path d="M12 51v-5m40 5v-5M18 38h4m20 0h4M25 30h14" />
+        </svg>
+        <!-- <span class="preloader-emblem-dot"></span> -->
+      </div>
+
+      <!-- <span class="preloader-name" data-en="Shri Bahuchar Mataji Temple" data-gu="શ્રી બહુચર માતાજી મંદિર">Shri Bahuchar Mataji Temple</span> -->
+
+      <div class="preloader-progress-block">
+        <div class="preloader-percent-row">
+          <span class="preloader-status-text" id="preloader-status-text" data-en="PREPARING SACRED ARCHIVE"
+            data-gu="પવિત્ર દર્શન તૈયાર થઈ રહ્યું છે">PREPARING SACRED ARCHIVE</span>
+          <span class="preloader-percent" id="preloader-percent">00%</span>
+        </div>
+        <span class="preloader-rule"><i id="preloader-bar"></i></span>
+      </div>
+
+      <span class="preloader-note">A SACRED LEGACY <b>·</b> A TIMELESS FAITH</span>
+    </div>
+
+    <span class="preloader-coordinate">21°44'46.7"N&nbsp;·&nbsp; , 70°59'36.6"E &nbsp;·&nbsp; RAJKOT , GUJARAT</span>
+  </div>
+
+  <!-- Editorial top scroll progress hairline -->
+  <div class="scroll-progress-bar" aria-hidden="true"><span id="scroll-progress-fill"></span></div>
+  <!-- Subtle ambient grain texture -->
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="header-inner container">
+      <a class="brand" href="#home" aria-label="Shri Bahuchar Mataji Temple home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none">
+            <path
+              d="M8 51h48M14 51V34l8-8 10-15 10 15 8 8v17M22 51V34l10-10 10 10v17M27 51V39h10v12M29 18h6M32 10V5M7 34l7-7 7 7M43 34l7-7 7 7"
+              stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M12 51v-5m40 5v-5M18 38h4m20 0h4M25 30h14" stroke="currentColor" stroke-width="1.1" />
+          </svg>
+        </span>
+        <span class="brand-copy">
+          <strong data-en="Shri Bahuchar Mataji Temple" data-gu="શ્રી બહુચર માતાજી મંદિર">Shri Bahuchar Mataji
+            Temple</strong>
+          <small>Bahucharaji · RAJKOT</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Main navigation">
+        <a class="nav-link is-active" href="#home" data-en="Home" data-gu="મુખ્ય પૃષ્ઠ">Home</a>
+        <a class="nav-link" href="#darshan" data-en="Darshan" data-gu="દર્શન">Darshan</a>
+        <a class="nav-link" href="#heritage" data-en="Heritage" data-gu="વારસો">Heritage</a>
+        <a class="nav-link" href="#legacy-stats" data-en="Legacy" data-gu="સેવા ગાથા">Legacy</a>
+        <a class="nav-link" href="#aerial-darshan" data-en="Aerial Film" data-gu="ડ્રોન દર્શન">Aerial Film</a>
+        <a class="nav-link" href="#gallery" data-en="Gallery" data-gu="ગેલેરી">Gallery</a>
+        <a class="nav-link" href="#festivals" data-en="Festivals" data-gu="ઉત્સવો">Festivals</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="language-toggle" id="language-toggle" type="button" aria-label="Switch language">
+          <span class="language-gu">ગુજરાતી</span><span class="language-divider">|</span><span
+            class="language-en is-current">EN</span>
+        </button>
+        <a class="header-cta magnetic" href="#darshan"><span class="cta-sun" aria-hidden="true">✺</span><span
+            data-en="Darshan Info" data-gu="દર્શન માહિતી">Darshan Info</span></a>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation menu"
+          aria-expanded="false" aria-controls="mobile-nav">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation" aria-hidden="true">
+      <a href="#home" data-en="Home" data-gu="મુખ્ય પૃષ્ઠ">Home</a>
+      <a href="#darshan" data-en="Darshan Information" data-gu="દર્શન માહિતી">Darshan Information</a>
+      <a href="#heritage" data-en="About & Heritage" data-gu="પરિચય અને વારસો">About & Heritage</a>
+      <a href="#legacy-stats" data-en="Legacy in Numbers" data-gu="શ્રદ્ધાની સેવા ગાથા">Legacy in Numbers</a>
+      <a href="#aerial-darshan" data-en="Aerial Drone Film" data-gu="આકાશી ડ્રોન દર્શન">Aerial Drone Film</a>
+      <a href="#gallery" data-en="Photo Gallery" data-gu="ફોટો ગેલેરી">Photo Gallery</a>
+      <a href="#festivals" data-en="Festivals & Events" data-gu="ઉત્સવો અને કાર્યક્રમો">Festivals & Events</a>
+      <a href="#visit" data-en="Plan Your Visit" data-gu="મુલાકાતનું આયોજન">Plan Your Visit</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO: replace assets/images/hero.webp with an approved temple photograph. -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-image-wrap" aria-hidden="true">
+        <img class="hero-image" src="assets/images/BG1.jpeg" decoding="async" fetchpriority="high">
+      </div>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <!-- <div class="hero-ornament" aria-hidden="true">
+        <svg viewBox="0 0 520 520" fill="none">
+          <circle cx="260" cy="260" r="222" />
+          <circle cx="260" cy="260" r="198" />
+          <circle cx="260" cy="260" r="174" />
+          <path
+            d="M260 20c24 40 24 74 0 102-24-28-24-62 0-102Zm0 480c-24-40-24-74 0-102 24 28 24 62 0 102ZM20 260c40-24 74-24 102 0-28 24-62 24-102 0Zm480 0c-40 24-74 24-102 0 28-24 62-24 102 0Z" />
+          <path d="M260 62 282 238 458 260 282 282 260 458 238 282 62 260 238 238 260 62Z" />
+          <path d="M92 92 226 226m202-134L294 226m134 202L294 294M92 428l134-134" />
+        </svg>
+      </div> -->
+      <div class="hero-content container">
+        <!-- <p class="eyebrow hero-eyebrow"><span></span><span data-en="RAJKOT · GUJARAT"
+            data-gu="રાજકોટ  · ગુજરાત">RAJKOT · GUJARAT</span><span></span></p> -->
+        <h1 id="hero-title" data-en="Shri Bahuchar<br>Mataji Temple" data-gu="શ્રી બહુચર<br>માતાજી મંદિર">Shri
+          Bahuchar<br>Mataji Temple</h1>
+        <p class="hero-subtitle" data-en="A sacred legacy. A timeless faith." data-gu="પવિત્ર વારસો. અખંડ શ્રદ્ધા.">A
+          sacred legacy. A timeless faith.</p>
+        <p class="hero-description"
+          data-en="Discover the temple, its living traditions and the devotion that brings people together."
+          data-gu="મંદિર, તેની જીવંત પરંપરાઓ અને સૌને જોડતી શ્રદ્ધાનો પરિચય મેળવો.">Discover the temple, its living
+          traditions and the devotion that brings people together.</p>
+        <div class="hero-buttons">
+          <a class="button button-primary magnetic" href="#heritage"><span data-en="Explore the Temple"
+              data-gu="મંદિરને જાણો">Explore the Temple</span><span aria-hidden="true">↗</span></a>
+          <a class="button button-ghost magnetic" href="#aerial-darshan"><span class="pin-icon"
+              aria-hidden="true">▶</span><span data-en="Watch Aerial Film" data-gu="ડ્રોન દર્શન જુઓ">Watch Aerial
+              Film</span></a>
+        </div>
+      </div>
+      <div class="hero-caption"><span class="caption-line"></span><span>21°44'46.7"N&nbsp; 70°59'36.6"E</span></div>
+      <a class="scroll-cue" href="#darshan"><span class="scroll-cue-ring"><span></span></span><small
+          data-en="SCROLL TO EXPLORE" data-gu="આગળ જુઓ">SCROLL TO EXPLORE</small></a>
+    </section>
+
+    <!-- QUICK INFORMATION -->
+    <section class="quick-info container" id="darshan" aria-label="Visitor information">
+      <article class="quick-item">
+        <span class="quick-icon" aria-hidden="true">
+          <svg viewBox="0 0 32 32">
+            <circle cx="16" cy="16" r="11" />
+            <path d="M16 9v7l5 3M16 3v3M16 26v3M3 16h3M26 16h3" />
+          </svg>
+        </span>
+        <div>
+          <h2 data-en="Darshan Timings" data-gu="દર્શન સમય">Darshan Timings</h2>
+          <p data-en="6:00 AM to 7:30 pm" data-gu="6:00 AM to 7:30 pm">6:00 AM to 7:30 pm</p>
+        </div>
+      </article>
+      <article class="quick-item">
+        <span class="quick-icon" aria-hidden="true">
+          <svg viewBox="0 0 32 32">
+            <path d="M16 4 19 12l8 1-6 5 2 9-7-5-7 5 2-9-6-5 8-1 3-8Z" />
+            <path d="M11 13c2-2 8-2 10 0M13 17h6" />
+          </svg>
+        </span>
+        <div>
+          <h2 data-en="Aarti Schedule" data-gu="આરતી સમય">Aarti Schedule</h2>
+          <p data-en="6:00 am & 7:00 pm" data-gu="6:00 am & 7:00 pm">6:00 am & 7:00 pm</p>
+        </div>
+      </article>
+      <article class="quick-item">
+        <span class="quick-icon" aria-hidden="true">
+          <svg viewBox="0 0 32 32">
+            <path d="M25 13c0 7-9 15-9 15S7 20 7 13a9 9 0 1 1 18 0Z" />
+            <circle cx="16" cy="13" r="3" />
+          </svg>
+        </span>
+        <div>
+          <h2 data-en="Temple Location" data-gu="મંદિરનું સ્થાન">Temple Location</h2>
+          <p data-en="RAJKOT, Gujarat" data-gu="રાજકોટ , મહેસાણા, ગુજરાત">RAJKOT, Gujarat</p>
+        </div>
+      </article>
+      <article class="quick-item">
+        <span class="quick-icon" aria-hidden="true">
+          <svg viewBox="0 0 32 32">
+            <path d="M8 5h5l3 7-4 3c2 4 4 6 8 8l3-4 7 3v5c0 2-2 3-4 3C14 28 4 18 4 7c0-1 2-2 4-2Z" />
+          </svg>
+        </span>
+        <div>
+          <h2 data-en="Contact & Help" data-gu="સંપર્ક અને સહાય">Contact & Help</h2>
+          <p data-en="+91 99799 96206" data-gu="+91 99799 96206">+91 99799 96206</p>
+        </div>
+      </article>
+    </section>
+
+    <div class="bandhani-divider" aria-hidden="true"></div>
+
+    <!-- HERITAGE: replace assets/images/d.png with an approved temple photograph. -->
+    <section class="heritage section-pad" id="heritage">
+      <div class="heritage-watermark" aria-hidden="true">શ્રી</div>
+      <div class="container heritage-grid">
+        <div class="heritage-visual reveal">
+          <div class="heritage-photo-frame">
+            <img src="assets/images/image1.png" alt="Carved marble entrance and pillars at Bahucharaji Temple"
+              loading="lazy" decoding="async">
+          </div>
+          <span class="vertical-label">OUR HERITAGE · OUR FAITH</span>
+        </div>
+        <div class="heritage-copy reveal">
+          <p class="eyebrow eyebrow-dark"><span></span><span data-en="A PLACE OF DEVOTION"
+              data-gu="શ્રદ્ધાનું પવિત્ર ધામ">A PLACE OF DEVOTION</span><span></span></p>
+          <h2 data-en="A place of devotion<br>and tradition." data-gu="શ્રદ્ધા અને<br>પરંપરાનું ધામ.">A place of
+            devotion<br>and tradition.</h2>
+          <p data-en="In the heart of RAJKOT, Shri Bahuchar Mataji Temple is a cherished centre of faith and community. Its marble architecture, rituals and festivals form part of a living cultural heritage."
+            data-gu="રાજકોટ ના હૃદયમાં આવેલું શ્રી બહુચર માતાજી મંદિર શ્રદ્ધા અને સમુદાયનું પવિત્ર કેન્દ્ર છે. તેનું આરસનું સ્થાપત્ય, ધાર્મિક વિધિઓ અને ઉત્સવો જીવંત સાંસ્કૃતિક વારસાનો ભાગ છે.">
+            In the heart of RAJKOT, Shri Bahuchar Mataji Temple is a cherished centre of faith and community. Its
+            marble architecture, rituals and festivals form part of a living cultural heritage.</p>
+          <a class="text-link" href="#visit"><span data-en="Discover the Temple" data-gu="મંદિર વિશે વધુ જાણો">Discover
+              the Temple</span><span aria-hidden="true">⟶</span></a>
+          <div class="heritage-note"><span class="note-rule"></span>
+            <p data-en="A timeless place where faith, culture and community meet."
+              data-gu="જ્યાં શ્રદ્ધા, સંસ્કૃતિ અને સમુદાયનો સંગમ થાય છે.">A timeless place where faith, culture and
+              community meet.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LIVING LEGACY STATS STRIP: animates smoothly when scrolled into view. -->
+    <section class="legacy-strip" id="legacy-stats" aria-labelledby="legacy-stats-title">
+      <div class="legacy-strip-backdrop" aria-hidden="true"></div>
+      <div class="container legacy-strip-inner">
+        <div class="legacy-strip-header reveal">
+          <p class="eyebrow"><span></span><span data-en="DEVOTION IN NUMBERS" data-gu="શ્રદ્ધા અને સેવાની ઝલક">DEVOTION
+              IN NUMBERS</span><span></span></p>
+          <h2 id="legacy-stats-title" data-en="Measured by faith,<br>remembered across generations."
+            data-gu="શ્રદ્ધાની ગણતરી,<br>પેઢીઓની અખંડ ભક્તિ.">Measured by faith,<br>remembered across generations.</h2>
+        </div>
+
+        <div class="stats-grid" role="list">
+          <article class="stat-card" role="listitem">
+            <div class="stat-card-top">
+              <span class="stat-index">01</span>
+              <span class="stat-glyph" aria-hidden="true">✺</span>
+            </div>
+            <div class="stat-value-wrap">
+              <span class="stat-number" data-target="2000" data-suffix="">0</span>
+            </div>
+            <h3 class="stat-label" data-en="Devotee Served" data-gu="ભક્તોની સેવા">Devotee Served</h3>
+            <span class="stat-rule" aria-hidden="true"><i></i></span>
+          </article>
+
+          <article class="stat-card" role="listitem">
+            <div class="stat-card-top">
+              <span class="stat-index">02</span>
+              <span class="stat-glyph" aria-hidden="true">❖</span>
+            </div>
+            <div class="stat-value-wrap">
+              <span class="stat-number" data-target="5000" data-suffix="">0</span>
+            </div>
+            <h3 class="stat-label" data-en="Puja Ceremonies Conducted" data-gu="પૂજા અને વિધિ સંપન્ન">Puja Ceremonies
+              Conducted</h3>
+            <span class="stat-rule" aria-hidden="true"><i></i></span>
+          </article>
+
+          <article class="stat-card" role="listitem">
+            <div class="stat-card-top">
+              <span class="stat-index">03</span>
+              <span class="stat-glyph" aria-hidden="true">◈</span>
+            </div>
+            <div class="stat-value-wrap">
+              <span class="stat-number" data-target="35" data-suffix="">0</span>
+            </div>
+            <h3 class="stat-label" data-en="Years of Devotions" data-gu="વર્ષોની અખંડ ભક્તિ">Years of Devotions</h3>
+            <span class="stat-rule" aria-hidden="true"><i></i></span>
+          </article>
+
+          <article class="stat-card" role="listitem">
+            <div class="stat-card-top">
+              <span class="stat-index">04</span>
+              <span class="stat-glyph" aria-hidden="true">✦</span>
+            </div>
+            <div class="stat-value-wrap">
+              <span class="stat-number" data-target="300" data-suffix="+">0</span>
+            </div>
+            <h3 class="stat-label" data-en="Community Events Hosted" data-gu="સામુદાયિક કાર્યક્રમો">Community Events
+              Hosted</h3>
+            <span class="stat-rule" aria-hidden="true"><i></i></span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- AERIAL DRONE FILM SECTION: place your drone footage at assets/video/temple-drone.mp4 -->
+    <section class="aerial-section section-pad" id="aerial-darshan" aria-labelledby="aerial-title">
+      <div class="container">
+        <div class="aerial-header reveal">
+          <div class="aerial-title-group">
+            <p class="eyebrow eyebrow-dark"><span></span><span data-en="AERIAL DARSHAN · DRONE FILM"
+                data-gu="આકાશી દર્શન · ડ્રોન ફિલ્મ">AERIAL DARSHAN · DRONE FILM</span><span></span></p>
+            <h2 id="aerial-title" data-en="From the sky,<br>sacred geometry." data-gu="આકાશમાંથી<br>પવિત્ર દર્શન.">From
+              the sky,<br>sacred geometry.</h2>
+          </div>
+
+        </div>
+
+        <div class="aerial-stage reveal" id="aerial-stage">
+          <div class="aerial-frame" id="aerial-frame">
+            <span class="aerial-bracket aerial-bracket-tl" aria-hidden="true"></span>
+            <span class="aerial-bracket aerial-bracket-tr" aria-hidden="true"></span>
+            <span class="aerial-bracket aerial-bracket-bl" aria-hidden="true"></span>
+            <span class="aerial-bracket aerial-bracket-br" aria-hidden="true"></span>
+
+            <!-- Replace assets/video/temple-drone.mp4 with your temple aerial drone footage. -->
+            <video class="aerial-video" id="drone-video" autoplay muted loop playsinline preload="metadata"
+              poster="assets/images/BG1.jpeg" aria-label="Aerial drone footage of Shri Bahuchar Mataji Temple">
+              <source src="assets/video/bgv1.mp4" type="video/mp4">
+              <source src="assets/video/bgv1.mp4" type="video/webm">
+            </video>
+
+            <!-- Smooth animated poster fallback shown gracefully if local drone video is not yet added -->
+            <div class="aerial-fallback" id="aerial-fallback" aria-hidden="true">
+              <img src="assets/images/hero.webp" alt="">
+            </div>
+
+            <div class="aerial-vignette" aria-hidden="true"></div>
+
+            <div class="aerial-hud-top">
+              <span class="aerial-pill">
+                <i class="aerial-live-dot" aria-hidden="true"></i>
+                <span data-en="4K AERIAL DRONE VIEW" data-gu="૪K આકાશી ડ્રોન દૃશ્ય">4K AERIAL DRONE VIEW</span>
+              </span>
+              <span class="aerial-coords">23°29'58.3"N · 72°02'41.6"E · RAJKOT</span>
+            </div>
+
+            <div class="aerial-hud-bottom">
+              <div class="aerial-caption">
+                <small data-en="CINEMATIC SANCTUARY TOUR" data-gu="મંદિર પરિસરની સફર">CINEMATIC SANCTUARY TOUR</small>
+                <h3 data-en="The Sacred Precinct at Golden Hour" data-gu="સુવર્ણ સંધ્યાએ પવિત્ર મંદિર પરિસર">The Sacred
+                  Precinct at Golden Hour</h3>
+              </div>
+
+              <div class="aerial-controls">
+                <button class="aerial-btn" id="drone-play-toggle" type="button" aria-label="Pause aerial film"
+                  aria-pressed="true">
+                  <span class="aerial-btn-icon" id="drone-play-icon" aria-hidden="true">❚❚</span>
+                  <span class="aerial-btn-text" id="drone-play-text" data-en="Pause" data-gu="થોભો">Pause</span>
+                </button>
+
+                <button class="aerial-btn aerial-btn-accent" id="drone-fullscreen-btn" type="button"
+                  aria-label="Open aerial film in fullscreen">
+                  <span class="aerial-btn-icon" aria-hidden="true">⤢</span>
+                  <span class="aerial-btn-text" data-en="Fullscreen" data-gu="ફુલ સ્ક્રીન">Fullscreen</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="bandhani-divider bandhani-divider-gold" aria-hidden="true"></div>
+
+    <!-- GALLERY: replace gallery-01.webp through gallery-04.webp with approved photos. -->
+    <section class="gallery-section section-pad" id="gallery">
+      <div class="container gallery-layout">
+        <div class="gallery-intro reveal">
+          <p class="eyebrow"><span></span><span data-en="VISUAL JOURNEY" data-gu="દૃશ્ય સફર">VISUAL
+              JOURNEY</span><span></span></p>
+          <h2 data-en="Glimpses of<br>Bahucharaji" data-gu="બહુચરાજીની<br>ઝલક">Glimpses of<br>Bahucharaji</h2>
+          <p data-en="A closer look at the temple, its architecture and moments of celebration."
+            data-gu="મંદિર, તેના સ્થાપત્ય અને ઉત્સવની ક્ષણોની એક ઝલક.">A closer look at the temple, its architecture and
+            moments of celebration.</p>
+          <a class="button button-outline-light" href="#gallery-viewer"><span data-en="Explore Gallery"
+              data-gu="ગેલેરી જુઓ">Explore Gallery</span><span aria-hidden="true">▧</span></a>
+          <div class="gallery-arrows gallery-arrows-desktop">
+            <button class="round-arrow magnetic" id="gallery-prev" type="button"
+              aria-label="Previous gallery image">←</button>
+            <button class="round-arrow magnetic" id="gallery-next" type="button"
+              aria-label="Next gallery image">→</button>
+          </div>
+        </div>
+        <div class="gallery-viewer reveal" id="gallery-viewer">
+          <button class="gallery-main" id="gallery-open" type="button" aria-label="Open current image in full screen">
+            <img id="gallery-image" src="assets/images/imggallery 1.png" alt="" loading="lazy" decoding="async">
+            <span class="gallery-expand" aria-hidden="true">↗</span>
+            <span class="gallery-count"><strong id="gallery-current">01</strong><i>/</i><span
+                id="gallery-total">04</span></span>
+          </button>
+          <div class="gallery-meta">
+            <div>
+              <h3 id="gallery-title">The temple facade</h3>
+              <p id="gallery-caption">Marble architecture · RAJKOT</p>
+            </div>
+            <div class="gallery-progress"><span id="gallery-progress-bar"></span></div>
+          </div>
+          <div class="gallery-thumbnails" id="gallery-thumbnails" aria-label="Choose a gallery image">
+            <button class="thumbnail is-current" type="button" data-slide="0" aria-label=""><img
+                src="assets/images/imggallery 1.png" alt="" loading="lazy" decoding="async"></button>
+            <button class="thumbnail" type="button" data-slide="1" aria-label=""><img
+                src="assets/images/imaggallery2.jpeg" alt="" loading="lazy" decoding="async"></button>
+            <button class="thumbnail" type="button" data-slide="2" aria-label=""><img src="assets/images/bg.png" alt=""
+                loading="lazy" decoding="async"></button>
+            <button class="thumbnail" type="button" data-slide="3" aria-label=""><img
+                src="assets/images/imaggallery4.jpeg" alt="" loading="lazy" decoding="async"></button>
+          </div>
+          <div class="gallery-arrows gallery-arrows-mobile">
+            <button class="round-arrow" id="gallery-prev-mobile" type="button"
+              aria-label="Previous gallery image">←</button>
+            <button class="round-arrow" id="gallery-next-mobile" type="button"
+              aria-label="Next gallery image">→</button>
+          </div>
+        </div>
+      </div>
+      <div class="gallery-ornament" aria-hidden="true"></div>
+    </section>
+
+    <div class="bandhani-divider bandhani-divider-gold" aria-hidden="true"></div>
+
+    <!-- FESTIVALS: replace assets/images/festival.webp with an approved festival photograph. -->
+    <section class="festivals section-pad" id="festivals">
+      <div class="container festivals-grid">
+        <div class="festival-image reveal">
+          <img src="assets/images/shiv.jpeg" alt="Bahucharaji Temple illuminated during a celebration" loading="lazy"
+            decoding="async">
+          <span class="image-corner-label">SHIV MANDIR</span>
+        </div>
+        <div class="festival-copy reveal">
+          <p class="eyebrow eyebrow-dark"><span></span><span data-en="SHIV MANDIR" data-gu="શિવ મંદિર">SHIV
+              MANDIR</span><span></span></p>
+          <h2 data-en="A sacred space of peace, faith and devotion." data-gu="શ્રદ્ધા, શાંતિ અને શિવભક્તિનું પાવન ધામ.">
+            A sacred space of peace, <br> and devotion.</h2>
+          <p data-en="Discover the divine presence of Lord Shiva in a place where faith finds peace and devotion becomes a way of life."
+            data-gu="જ્યાં શ્રદ્ધાને શાંતિ મળે છે અને ભક્તિ જીવનનો માર્ગ બને છે, એવા પવિત્ર શિવધામમાં ભગવાન મહાદેવની દિવ્ય અનુભૂતિ કરો.">
+            Discover the divine presence of Lord Shiva in a place where faith finds peace and devotion becomes a way of
+            life.</p>
+          <a class="text-link" href="#visit"><span data-en="Visitor & Event Information"
+              data-gu="મુલાકાતી અને કાર્યક્રમની માહિતી">Visitor & Event Information</span><span
+              aria-hidden="true">⟶</span></a>
+        </div>
+        <aside class="visit-card reveal" id="visit">
+          <div class="visit-card-pattern" aria-hidden="true"></div>
+          <span class="visit-card-icon" aria-hidden="true">⌖</span>
+          <p class="eyebrow eyebrow-dark"><span></span><span data-en="PLAN YOUR VISIT" data-gu="મુલાકાતનું આયોજન">PLAN
+              YOUR VISIT</span><span></span></p>
+          <h3 data-en="Find your way<br>to Bahucharaji." data-gu="બહુચરાજી સુધી<br>પહોંચો.">Find your way<br>to
+            Bahucharaji.</h3>
+          <p data-en="RAJKOT district, Gujarat, India" data-gu="રાજકોટ , મહેસાણા જિલ્લો, ગુજરાત, ભારત">
+            RAJKOT district, Gujarat, India</p>
+          <a class="text-link" href="https://maps.app.goo.gl/m4Tn5ZFLRn8aZLKr5"
+            target="_blank" rel="noopener noreferrer"><span data-en="Get Directions" data-gu="રસ્તો જુઓ">Get
+              Directions</span><span aria-hidden="true">↗</span></a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  
+<footer class="site-footer">
+  <div class="container footer-main">
+
+    <!-- Brand -->
+    <div>
+      <a class="brand footer-brand" href="#home" aria-label="Back to top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none">
+            <path d="M8 51h48M14 51V34l8-8 10-15 10 15 8 8v17M22 51V34l10-10 10 10v17M27 51V39h10v12M29 18h6M32 10V5"
+              stroke="currentColor" stroke-width="1.35"
+              stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </span>
+        <span class="brand-copy">
+          <strong data-en="Shri Bahuchar Mataji Temple"
+            data-gu="શ્રી બહુચર માતાજી મંદિર">
+            Shri Bahuchar Mataji Temple
+          </strong>
+          <small>Bahucharaji · RAJKOT</small>
+        </span>
+      </a>
+    </div>
+
+    <!-- Explore -->
+    <div class="footer-links">
+      <h2 data-en="Explore" data-gu="માહિતી">Explore</h2>
+      <a href="#heritage" data-en="About the Temple" data-gu="મંદિર વિશે">About the Temple</a>
+      <a href="#legacy-stats" data-en="Legacy in Numbers" data-gu="સેવા ગાથા">Legacy in Numbers</a>
+      <a href="#aerial-darshan" data-en="Aerial Drone Film" data-gu="આકાશી ડ્રોન દર્શન">Aerial Drone Film</a>
+      <a href="#gallery" data-en="Photo Gallery" data-gu="ફોટો ગેલેરી">Photo Gallery</a>
+    </div>
+
+    <!-- Visit -->
+    <div class="footer-links">
+      <h2 data-en="Visit" data-gu="મુલાકાત">Visit</h2>
+      <a href="#darshan" data-en="Darshan Information" data-gu="દર્શન માહિતી">Darshan Information</a>
+      <a href="#festivals" data-en="Festivals & Events" data-gu="ઉત્સવો અને કાર્યક્રમો">Festivals & Events</a>
+      <a href="#visit" data-en="Location & Directions" data-gu="સ્થાન અને રસ્તો">Location & Directions</a>
+      <a href="https://bahucharajitemple.org/" target="_blank" rel="noopener noreferrer">Official Website</a>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-links footer-contact">
+      <h2 data-en="Contact" data-gu="સંપર્ક">Contact</h2>
+
+      <a href="tel:+919979996206" class="footer-contact-item">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M5 3h4l2 5-3 2a16 16 0 0 0 6 6l2-3 5 2v4c0 1-1 2-2 2C10 20 4 14 3 5c0-1 1-2 2-2Z"
+            stroke="currentColor" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>
+          <small data-en="Phone" data-gu="ફોન">Phone</small>
+          +91 99799 96206
+        </span>
+      </a>
+
+      <a href="mailto:kvyasderdi@yahoo.co.in" class="footer-contact-item">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <rect x="3" y="5" width="18" height="14" rx="2"
+            stroke="currentColor" stroke-width="1.5"/>
+          <path d="m4 7 8 6 8-6"
+            stroke="currentColor" stroke-width="1.5"
+            stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>
+          <small data-en="Email" data-gu="ઈમેઇલ">Email</small>
+          kvyasderdi@yahoo.co.in
+        </span>
+      </a>
+    </div>
+
+    
+  </div>
+  <!-- Blessing -->
+  <div class="footer-blessing">
+    <p data-en="May Maa Bahuchar bless you."
+      data-gu="મા બહુચરના આશીર્વાદ સૌ પર રહે.">
+      May Maa Bahuchar bless you.
+    </p>
+
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="container footer-bottom">
+    <span>© <span id="current-year"></span> Shri Bahuchar Mataji Temple</span>
+    <span>RAJKOT · Gujarat · India</span>
+    <a href="#home" class="back-top">BACK TO TOP ↑</a>
+  </div>
+</footer>
+
+
+  <!-- Background ambience: add your licensed/temple-approved MP3 at the path below. -->
+  <audio id="site-audio" preload="none" loop playsinline>
+    <source src="assets/audio/offering_at_dawn.mp4" type="audio/mpeg">
+  </audio>
+  <button class="music-toggle" id="music-toggle" type="button" aria-label="Play temple music" aria-pressed="false"
+    title="Play temple music">
+    <span class="music-toggle-icon" aria-hidden="true">
+      <svg class="music-icon-play" viewBox="0 0 24 24" fill="none">
+        <path d="M8 5.5v13l10-6.5-10-6.5Z" fill="currentColor" />
+      </svg>
+      <svg class="music-icon-pause" viewBox="0 0 24 24" fill="none">
+        <path d="M7.5 5.5h3.5v13H7.5zM13 5.5h3.5v13H13z" fill="currentColor" />
+      </svg>
+      <span class="music-equalizer"><i></i><i></i><i></i></span>
+    </span>
+    <span class="music-toggle-copy">
+      <strong id="music-toggle-label">Play music</strong>
+      <small id="music-toggle-hint">TEMPLE AMBIENCE</small>
+    </span>
+  </button>
+  <span class="visually-hidden" id="music-status" aria-live="polite">Background music is ready.</span>
+
+  <!-- FULL-SCREEN GALLERY LIGHTBOX -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true"
+    aria-label="Temple photo viewer">
+    <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close image viewer">×</button>
+    <button class="lightbox-arrow lightbox-prev" id="lightbox-prev" type="button" aria-label="Previous image">←</button>
+    <figure class="lightbox-figure"><img id="lightbox-image" src="" alt="">
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button class="lightbox-arrow lightbox-next" id="lightbox-next" type="button" aria-label="Next image">→</button>
+  </div>
+</body>
+
+</html>
